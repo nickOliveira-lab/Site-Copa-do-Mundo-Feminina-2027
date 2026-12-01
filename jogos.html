@@ -49,9 +49,67 @@
             <div>
                 <h3>Brasil x [Adversária]</h3>
                 <p>Brasilia * Estádio do Dique</p>
-            </div>
-
+            </div>        
         </Section>
+
+        <section aria-label="Deixe seu Palpite">
+            <h1>Deixe seu Palpite</h1>
+
+            <form>
+                <label for="nome">Nome</label>
+                <input id="nome" type="text" required>
+                <label for="email">Email</label>
+                <input id="email" type="text" required>
+
+                <fieldset>
+    <legend>Brasil x [Adversária] · 24/06</legend>
+
+    <div>
+      <label for="jogo1_brasil">Gols do Brasil</label>
+      <input type="number" id="jogo1_brasil" name="jogo1_brasil" min="0" step="1" />
+    </div>
+
+    <div>
+      <label for="jogo1_adversaria">Gols da adversária</label>
+      <input type="number" id="jogo1_adversaria" name="jogo1_adversaria" min="0" step="1" />
+    </div>
+  </fieldset>
+
+  <!-- Jogo 2: 29/06 -->
+  <fieldset>
+    <legend>Brasil x [Adversária] · 29/06</legend>
+
+    <div>
+      <label for="jogo2_brasil">Gols do Brasil</label>
+      <input type="number" id="jogo2_brasil" name="jogo2_brasil" min="0" step="1" />
+    </div>
+
+    <div>
+      <label for="jogo2_adversaria">Gols da adversária</label>
+      <input type="number" id="jogo2_adversaria" name="jogo2_adversaria" min="0" step="1" />
+    </div>
+  </fieldset>
+
+  <!-- Jogo 3: 04/07 -->
+  <fieldset>
+    <legend>Brasil x [Adversária] · 04/07</legend>
+
+    <div>
+      <label for="jogo3_brasil">Gols do Brasil</label>
+      <input type="number" id="jogo3_brasil" name="jogo3_brasil" min="0" step="1" />
+    </div>
+
+    <div>
+      <label for="jogo3_adversaria">Gols da adversária</label>
+      <input type="number" id="jogo3_adversaria" name="jogo3_adversaria" min="0" step="1" />
+    </div>
+  </fieldset>
+
+  <button type="submit">Enviar palpite</button>
+
+            </form>
+
+        </section>
 
     </main>
     

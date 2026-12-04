@@ -8,80 +8,72 @@
 <body>
     <header>
         <p>Copa Feminina 2027</p>
-        <nav arial-label = "Principal">
-        <ul>
-            <li><a href="index.html" aria-current="page">Inicio</a></li>
-            <li><a href="Selecoes.html" aria aria-current="page">Seleções</a></li>
-            <li><a href="Sedes.html" aria-current="page">Sedes</a></li>
-            <li><a href="Jogos.html" aria-current="page">Jogos</a> </li>
-        </ul>
-    </nav>
-</header>
+        <nav aria-label="Principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="selecoes.html" aria-current="page">Seleções</a></li>
+                <li><a href="sedes.html">Sedes</a></li>
+                <li><a href="jogos.html">Jogos</a></li>
+            </ul>
+        </nav>
+    </header>
+
     <main>
-        <section>
-        <h1>Seleções Classificadas</h1>
-        <p>32 vagas no total. A lista cresce conforme as eliminatórias e a repescagem terminam.</p>
+        <section id="selecoes">
+            <h1>Seleções Classificadas</h1>
+            <p>32 vagas no total. A lista cresce conforme as eliminatórias e a repescagem terminam.</p>
         </section>
-        <section>
-            <nav arial-label = "Filtros">
-                <ul>
-                    <button type = "button" aria-pressed="true" dara-filter="todas">Todas</button>
-                    <button type = "button" aria-pressed="true" dara-filter="todas">AFC</button>
-                    <button type = "button" aria-pressed="true" dara-filter="todas">CAF</button>
-                    <button type = "button" aria-pressed="true" dara-filter="todas">Concacaf</button>
-                    <button type = "button" aria-pressed="true" dara-filter="todas">Conmebol</button>
-                    <button type = "button" aria-pressed="true" dara-filter="todas">OFC</button>
-                    <button type = "button" aria-pressed="true" dara-filter="todas">UEFA</button>
-                    <label for="busca">Buscar seleção:</label>
-                    <input id="busca" type="text" required>
-                </ul>
-            </nav>
+
+        <section aria-label="Filtros e busca de seleções">
+            <div role="group" aria-label="Filtrar por confederação">
+                <button type="button" aria-pressed="true" data-filter="todas">Todas</button>
+                <button type="button" aria-pressed="false" data-filter="afc">AFC</button>
+                <button type="button" aria-pressed="false" data-filter="caf">CAF</button>
+                <button type="button" aria-pressed="false" data-filter="concacaf">Concacaf</button>
+                <button type="button" aria-pressed="false" data-filter="conmebol">Conmebol</button>
+                <button type="button" aria-pressed="false" data-filter="ofc">OFC</button>
+                <button type="button" aria-pressed="false" data-filter="uefa">UEFA</button>
+            </div>
+
+            <div>
+                <label for="busca">Buscar seleção:</label>
+                <input id="busca" type="search">
+            </div>
         </section>
-        <section class="secao-Selecoes">
 
-            <div calss="Carrossel-container">
-                
-                <button type = "button" id="grid-anterior">&larr;</button>
+        <section class="secao-selecoes" aria-label="Lista de seleções">
+            <div class="carrossel-container">
+                <button type="button" id="grid-anterior" aria-label="Seleções anteriores">&larr;</button>
 
-                <div id="grid-selecoes" class= "grid-selecoes">
-                    
+                <div id="grid-selecoes" class="grid-selecoes">
                     <article>
-
-                    <img src="img/jumentusFC.jpg" alt="Seleção 1" width="200" height="150">
-                    <h3>Seleção 1</h3>
-                    <p>Confederação : UEFA</p>
-
+                        <img src="img/jumentusFC.jpg" alt="Escudo ou foto da Seleção 1" width="200" height="150">
+                        <h2>Seleção 1</h2>
+                        <p>Confederação: UEFA</p>
                     </article>
 
                     <article>
-                        <img src = "img/pariz-sangerman.jpg" alt = "selecao2" width="200" height="150">
-                        <h3>Selecao 2</h3>
+                        <img src="img/pariz-sangerman.jpg" alt="Escudo ou foto da Seleção 2" width="200" height="150">
+                        <h2>Seleção 2</h2>
                         <p>Confederação: AFC</p>
                     </article>
 
                     <article>
-                        <img src = "img/Real-Madruga.jpg" alt = "selecao2" width="200" height="150">
-                        <h3>Selecao 3</h3>
+                        <img src="img/Real-Madruga.jpg" alt="Escudo ou foto da Seleção 3" width="200" height="150">
+                        <h2>Seleção 3</h2>
                         <p>Confederação: CAF</p>
                     </article>
-                    
+
                     <article>
-                        <img src = "img/real-matismo.jpg" alt = "selecao2" width="200" height="150">
-                        <h3>Selecao 4</h3>
+                        <img src="img/real-matismo.jpg" alt="Escudo ou foto da Seleção 4" width="200" height="150">
+                        <h2>Seleção 4</h2>
                         <p>Confederação: CONCACAF</p>
-                    </article>                                    
-                
+                    </article>
                 </div>
 
-                <button type ="button" class="grid-selecoes">&rarr;</button>
-
-            
-
+                <button type="button" id="grid-proximo" aria-label="Próximas seleções">&rarr;</button>
             </div>
-
         </section>
-
     </main>
-    
 </body>
 </html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogos da Copa</title>
+</head>
+<body>
+    <header>
+        <p>Copa Feminina 2027</p>
+        <nav arial-label = "Principal">
+        <ul>
+            <li><a href="index.html" aria-current="page">Inicio</a></li>
+            <li><a href="Selecoes.html" aria aria-current="page">Seleções</a></li>
+            <li><a href="Sedes.html" aria-current="page">Sedes</a></li>
+            <li><a href="Jogos.html" aria-current="page">Jogos</a> </li>
+        </ul>
+        </nav>
+    </header>
+    <main>
+        <Section id="proximosJogos" aria-label="Próximos jogos da Copa">
+            <h1>Proximos jogos da Copa</h1>
+            <div>
+                <time datetime="2027-06-24">
+                    <span>24</span>
+                    <span>jun</span>
+                </time>
+            </div>
+            <div>
+                <h3>Brasil x [Adversária]</h3>
+                <p>Rio de janeiro * Maracanã * Jogo de abertura</p>
+            </div>
+            <div>
+                <time datetime="2027-06-29">
+                    <span>29</span>
+                    <span>jun</span>
+                </time>
+            </div>
+            <div>
+                <h3>Brasil x [Adversária]</h3>
+                <p>São Paulo * Estádio do Dique</p>
+            </div>
+            <div>
+                <time datetime="2027-07-04">
+                    <span>04</span>
+                    <span>jul</span>
+                </time>
+            </div>
+            <div>
+                <h3>Brasil x [Adversária]</h3>
+                <p>Brasilia * Estádio do Dique</p>
+            </div>        
+        </Section>
+
+        <section id="palpite" aria-label="Deixe seu Palpite">
+            <h1>Deixe seu Palpite</h1>
+
+            <form>
+                <label for="nome">Nome</label>
+                <input id="nome" type="text" required>
+                <label for="email">Email</label>
+                <input id="email" type="text" required>
+
+            <fieldset>
+                <legend>Brasil x [Adversária] · 24/06</legend>
+
+                <div>
+                <label for="jogo1_brasil">Gols do Brasil</label>
+                <input type="number" id="jogo1_brasil" name="jogo1_brasil" min="0" step="1" />
+                </div>
+
+                <div>
+                <label for="jogo1_adversaria">Gols da adversária</label>
+                <input type="number" id="jogo1_adversaria" name="jogo1_adversaria" min="0" step="1" />
+                </div>
+            </fieldset>
+
+            <!-- Jogo 2: 29/06 -->
+            <fieldset>
+                <legend>Brasil x [Adversária] · 29/06</legend>
+
+                <div>
+                <label for="jogo2_brasil">Gols do Brasil</label>
+                <input type="number" id="jogo2_brasil" name="jogo2_brasil" min="0" step="1" />
+                </div>
+
+                <div>
+                <label for="jogo2_adversaria">Gols da adversária</label>
+                <input type="number" id="jogo2_adversaria" name="jogo2_adversaria" min="0" step="1" />
+                </div>
+            </fieldset>
+
+            <!-- Jogo 3: 04/07 -->
+            <fieldset>
+                <legend>Brasil x [Adversária] · 04/07</legend>
+
+                <div>
+                <label for="jogo3_brasil">Gols do Brasil</label>
+                <input type="number" id="jogo3_brasil" name="jogo3_brasil" min="0" step="1" />
+                </div>
+
+                <div>
+                <label for="jogo3_adversaria">Gols da adversária</label>
+                <input type="number" id="jogo3_adversaria" name="jogo3_adversaria" min="0" step="1" />
+                </div>
+            </fieldset>
+
+            <button type="submit">Enviar palpite</button>
+
+            </form>
+
+        </section>
+
+    </main>
+    
+</body>
+</html>

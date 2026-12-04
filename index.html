@@ -1,99 +1,114 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Copa Feminina 2027 - Brasil</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Copa Feminina 2027 — Brasil</title>
 </head>
 <body>
-    <header>
-        <div>
-        <a href="#">Copa Feminina 2027</a> 
-        <nav arial-label = "Principal">
-        <ul>
-            <li><a href="index.html" aria-current="page">Inicio</a></li>
-            <li><a href="Selecoes.html" aria-current="page">Seleções</a></li>
-            <li><a href="Sedes.html" aria-current="page">Sedes</a></li>
-            <li><a href="Jogos.html" aria-current="page">Jogos</a> </li>
-        </ul>
-         </nav>
-        </div>
-    </header>
-    <main>
-        <section id="hero">
-            <div>
-            <p>Brasil - Primeira edição na America do Sul</p>
-            <h1>Copa do Mundo Feminina 2027</h1>
-            <p>De 24 de junho a 25 de julho de 2027, com 32 seleções em 8 cidades-sede</p>
-                <div>
-            <a href="Jogos.html" class="btn-primary">Ver jogos do Brasil</a>
-            <a href="Sedes.html" class="btn-outline">Confira as sedes</a>
-                </div>
-            </div>
-        
-            <figure class="placeholder">
-                <img src="img/mulher-futebol-feminino-destaque.jpg" alt="Seleção Brasileira de futebol feminino" width="450" height="300">
-                <ficaption>Seleção Brasileira de futebol Feminino</ficaption>
-            </figure>
-        </div>
-        
-        </section>
- 
-        <section id="contagem">
-            <h2>Faltam para a apertura no Maracanã</h2>
-            <p><span id = "dias">000</span> dias,
-                <span id = "horas">000</span> horas e
-                <span id = "minutos">000</span> minutos
-                </p>
-        </section>
-        <section id="ingressos">
-            <div>
-            <h3>Ingressos</h3>
-            <p> A venda abre em 1º de dezembro de 2026, às 10h (horário de Brasília), com entradas a partir
-                de R$ 30. Os ingressos são vendidos só pelo site oficial da FIFA.</p>
-            </div>
 
-                <a href="https://www.fifa.com/pt/tickets" calss="btn-primary" target="_blank" rel="noopener noreferrer">Comprar no site da FIFA <span aria-hidden="true">↗</span>
-                <span class="sr-only">(abre em nova)</span>
-                </a>
-        </section>
-        <section id="explore">
-            <h2>Exploque a Copa</h2>
-            <article>
-                <h4>32 Seleções</h4>
-                <p>Quem já garantiu a vaga, por confederação.</p>
-                <a href="Selecoes.html">Ver seleções</a>
-            </article>
-            <article>
-                <h4>8 cidades-sede</h4>
-                <p>Os estádios que recebem os jogos</p>
-                <a href="Sedes.html">Ver sedes</a>
-            </article>
-            <article>
-                <h4>Jogos do Brasil</h4>
-                <p>Datas, estádios e seu palpite.</p>
-                <a href="Jogos.html">Ver jogos</a>
-            </article>
-        </section>
- 
-    </main>
-        <footer>
-            <p>Dados oficiais:
-            <a href="https://www.gov.br/esporte">
-                Ministério do Esporte</a>
-            </p>
-            <p><small>Fotos: Wikimedia Commons,
-            licença CC BY-SA 4.0</small></p>
-            <p><small>© 2026 Copa Feminina 2027.
-            Site não oficial, sem vínculo com a FIFA.
-            </small></p>
-        </footer>
- 
- 
-   
+  <!-- Cabeçalho -->
+  <header>
+    <div>
+      <a href="#">Copa Feminina 2027</a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="#" aria-current="page">Início</a></li>
+          <li><a href="#">Seleções</a></li>
+          <li><a href="#">Sedes</a></li>
+          <li><a href="#">Jogos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Conteúdo principal -->
+  <main>
+
+    <!-- Hero -->
+    <section id="hero" aria-labelledby="hero-titulo">
+      <div>
+        <p>Brasil · primeira edição na América do Sul</p>
+        <h1 id="hero-titulo">Copa do Mundo Feminina 2027</h1>
+        <p>De 24 de junho a 25 de julho de 2027, com 32 seleções em 8 cidades-sede.</p>
+        <div>
+          <a href="#" class="btn-primary">Ver jogos do Brasil</a>
+          <a href="#" class="btn-outline">Conhecer as sedes</a>
+        </div>
+      </div>
+      <figure class="placeholder">
+        <figcaption>Imagem de destaque: [foto de jogadoras ou estádio]</figcaption>
+      </figure>
+    </section>
+
+    <!-- Contagem regressiva -->
+    <section id="contagem" aria-labelledby="contagem-titulo">
+      <h2 id="contagem-titulo">Faltam para a abertura no Maracanã</h2>
+      <div aria-live="polite">
+        <div>
+          <span id="cd-days">000</span>
+          <span>dias</span>
+        </div>
+        <div>
+          <span id="cd-hours">00</span>
+          <span>horas</span>
+        </div>
+        <div>
+          <span id="cd-minutes">00</span>
+          <span>minutos</span>
+        </div>
+        <div>
+          <span id="cd-seconds">00</span>
+          <span>segundos</span>
+        </div>
+      </div>
+      <p>Números atualizados por JavaScript</p>
+    </section>
+
+    <!-- Ingressos -->
+    <section id="ingressos" aria-labelledby="ingressos-titulo">
+      <div>
+        <h2 id="ingressos-titulo">Ingressos</h2>
+        <p>A venda abre em 1º de dezembro de 2026, às 10h (horário de Brasília), com entradas a partir de R$ 30. Os ingressos são vendidos só pelo site oficial da FIFA.</p>
+      </div>
+      <a href="https://www.fifa.com/tickets" class="btn-primary" target="_blank" rel="noopener noreferrer">
+        Comprar no site da FIFA <span aria-hidden="true">↗</span>
+        <span class="sr-only">(abre em nova aba)</span>
+      </a>
+    </section>
+
+    <!-- Explore a Copa -->
+    <section id="explore" aria-labelledby="explore-titulo">
+      <h2 id="explore-titulo">Explore a Copa</h2>
+      <div>
+        <article>
+          <h3>32 seleções</h3>
+          <p>Quem já garantiu vaga, por confederação.</p>
+          <a href="#">Ver seleções</a>
+        </article>
+        <article>
+          <h3>8 cidades-sede</h3>
+          <p>Os estádios que recebem os jogos.</p>
+          <a href="#">Ver sedes</a>
+        </article>
+        <article>
+          <h3>Jogos do Brasil</h3>
+          <p>Datas, estádios e o seu palpite.</p>
+          <a href="#">Ver jogos</a>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>
+      Fontes dos dados:
+      <a href="https://www.fifa.com" target="_blank" rel="noopener noreferrer">FIFA</a>,
+      <a href="https://www.cbf.com.br" target="_blank" rel="noopener noreferrer">CBF</a>
+    </p>
+  </footer>
+
 </body>
 </html>

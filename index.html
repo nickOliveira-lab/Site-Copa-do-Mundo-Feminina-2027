@@ -109,6 +109,32 @@
       <a href="https://www.cbf.com.br" target="_blank" rel="noopener noreferrer">CBF</a>
     </p>
   </footer>
+  <script>
+    var abertura = new Date(2027, 5, 16, 0, 0).getTime();
+    var elDias = document.getElementById('cd-days');
+    var elHoras = document.getElementById('cd-hours');
+    var elMinutos = document.getElementById('cd-minutes');
+    var elSegundos = document.getElementById('cd-seconds');
 
+    function atualizarContador(){
+      var agora = Date.now();
+      var diferenca = abertura - agora;
+      if (diferenca <0 ) diferenca =0;
+
+      var dias = Math.floor(diferenca / 86400000);
+      var horas = Math.floor((diferenca % 86400000) / 3600000);
+      var minutos = Math.floor((diferenca % 3600000) / 60000);
+      var segundos = Math.floor((diferenca % 60000) / 1000);
+
+
+      elDias.textContent = String(dias).padStart(3, '0');
+      elHoras.textContent = String(horas).padStart(2, '0');
+      elMinutos.textContent = String(minutos).padStart(2, '0');
+      elSegundos.textContent = String(segundos).padStart(2, '0');
+
+    }
+      atualizarContador();
+      setInterval(atualizarContador, 1000);
+  </script>
 </body>
 </html>

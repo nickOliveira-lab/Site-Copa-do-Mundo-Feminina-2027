@@ -15,6 +15,8 @@
     <link rel="stylesheet" href="css/tokens.css">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/home.css">
+    <script src="js/countdown.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -33,22 +35,31 @@
     </div>
   </header>
 
-  <main id="conteudo" class="container">
-    <h1>O futebol é delas.</h1>
-    <p>O mundo está de olho.</p>
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="container hero--inner">
+        <div class="hero__texto">
+          <p class="hero__etiqueta">Brasil * 24 de junho a 25 de julho de 2027</p>
+          <h1 id="hero__titulo">
+            O futebol é delas.
+            <span>O mundo está de olho.</span>
+          </h1>
+          <p class="hero__descricao">
+            Acompanhe seleções, jogos e cidades-sede da Copa do mundo
+            Feminina de 2027 em um portal independente.
+          </p>
+          <div class="hero__acoes">
+            <a class="btn btn--claro" href="selecoes.html">Ver seleções</a>
+            <a class="btn btn--contorno-claro" href="jogos.html">Ver jogos</a>
+          </div>
+        </div>
 
-    <h2>Botões</h2>
-    <a class="btn btn--primario" href="#">Comprar ingressos</a>
-    <button class="btn btn--secundario" type="button">Ver seleções</button>
+        <div class="hero__arte" aria-hidden="true"></div>
 
-    <h2>Badges</h2>
-    <span class="badge">CONMEBOL</span>
-    <span class="badge badge--atencao">Ao vivo</span>
+      </div>
+    </section>
 
-    <h2>Campo de busca</h2>
-    <label class="sr-only" for="busca">Buscar seleção</label>
-    <input class="campo" type="search" id="busca" name="busca"
-           placeholder="Buscar seleção" autocomplete="off">
+    
   </main>
 
   <footer class="footer">

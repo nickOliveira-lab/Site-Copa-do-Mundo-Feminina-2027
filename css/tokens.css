@@ -15,7 +15,10 @@
     --cor-fundo: var(--off-white);
     --cor-texto: var(--carvao);
     --cor-destaque: var(--verde-campo);
-    --cor-header: var(--verde-floresta)
+    --cor-header: var(--verde-floresta);
+    --cor-texto-invertido: var(--off-white);
+    --cor-superficie: #FFFFFF;
+    --cor-borda-campo: #7A8582;
 
     /*Fontes*/
 

@@ -145,6 +145,23 @@
   background: var(--verde-campo);
   color: var(--cor-texto-invertido);
 }
+.btn--claro {
+  background: var(--off-white);
+  color: var(--verde-floresta);
+}
+
+.btn--claro:hover{
+  background: var(--amarelo-areia);
+}
+
+.btn--contorno-claro{
+  border-color: var(--off-white);
+  color: var(--off-white);
+}
+
+.btn--contorno-claro:hover{
+  background: rgba(245, 243, 236, 0.12);
+}
 
 /* ---------- Badges ---------- */
 .badge {

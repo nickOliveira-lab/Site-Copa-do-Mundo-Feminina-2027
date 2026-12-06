@@ -1,63 +1,94 @@
-/*tokens.css - Site Copa*/
-/*Decisões de paleta de cores, estilos e fontes*/
+/* base.css — reset, tipografia e utilitários globais*/
 
-:root {
-    /*Paleta de cores*/
-    --verde-floresta: #103D32;
-    --verde-campo: #176B50;
-    --amarelo-areia: #EACB63;
-    --coral: #E56D50;
-    --off-white: #F5F3EC;
-    --carvao: #202B29;
-
-    /*Papeis das cores*/
-
-    --cor-fundo: var(--off-white);
-    --cor-texto: var(--carvao);
-    --cor-destaque: var(--verde-campo);
-    --cor-header: var(--verde-floresta)
-
-    /*Fontes*/
-
-    --fonte-titulo: "Archivo", system-ui, sans-serif;
-    --fonte-texto: 'Inter', system-ui, sans-serif;
-
-    /*Tamanho de texto (Mobile)*/
-    --titulo-principal: 2.25rem;   /* 36px */
-    --titulo-secao:     1.625rem;  /* 26px */
-    --titulo-card:      1.125rem;  /* 18px */
-    --texto-base:       1rem;      /* 16px */
-    --texto-legenda:    0.75rem;   /* 12px */ 
-    
-    /*Espaçamentos*/
-
-    --espaco-1:  4px;
-    --espaco-2:  8px;
-    --espaco-4:  16px;
-    --espaco-6:  24px;
-    --espaco-8:  32px;
-    --espaco-12: 48px;
-    --espaco-16: 64px;
-
-    /*Bordas, layout e movimentos*/
-
-    --raio-sm: 8px;
-    --raio-md: 12px;
-    --raio-lg: 16px;
-    --largura-maxima: 1280px;
-    --altura-campo: 44px;
-    --transicao: 200ms ease;
-    --sombra-suave: 0 2px 8px rgba(16, 61, 50, 0.12);
-
+/* ---------- Reset ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
-/* Tamanho de texto no desktop*/
+* {
+  margin: 0;
+}
 
-@media (min-width: 1024px){
-    :root {
-        --titulo-principal: 4rem;
-        --titulo-secao: 2.25rem;
-        --titulo-card: 1.25rem;
-        --texto-legenda: 0.875rem;
-    }
+/*Corpo da página*/
+body {
+  font-family: var(--fonte-texto);
+  font-size: var(--texto-base);
+  line-height: 1.5;
+  color: var(--cor-texto);
+  background: var(--cor-fundo);
+}
+
+/*Títulos*/
+h1,
+h2,
+h3 {
+  font-family: var(--fonte-titulo);
+  line-height: 1.1;
+}
+
+h1 {
+  font-size: var(--titulo-principal);
+  font-weight: 800;
+}
+
+h2 {
+  font-size: var(--titulo-secao);
+  font-weight: 800;
+}
+
+h3 {
+  font-size: var(--titulo-card);
+  font-weight: 700;
+}
+
+/* Imagens e links*/
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--cor-destaque);
+}
+
+/*Foco visível (acessibilidade)*/
+:focus-visible {
+  outline: 3px solid var(--cor-destaque);
+  outline-offset: 3px;
+}
+
+/*Container centralizado*/
+.container {
+  max-width: var(--largura-maxima);
+  margin-inline: auto;
+  padding-inline: var(--espaco-4);
+}
+
+@media (min-width: 640px) {
+  .container {
+    padding-inline: var(--espaco-6);
+  }
+}
+
+/*Texto só para leitor de tela*/
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+/*Respeitar quem pede menos animação*/
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
 }

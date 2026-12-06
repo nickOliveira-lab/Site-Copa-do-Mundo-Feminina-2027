@@ -1,0 +1,183 @@
+/* components.css — header, footer, botões, badges e campos
+   Nomes seguem BEM: bloco__elemento--modificador*/
+
+/*Link de pular para o conteúdo */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: var(--espaco-4);
+  z-index: 100;
+  padding: var(--espaco-2) var(--espaco-4);
+  background: var(--amarelo-areia);
+  color: var(--carvao);
+  font-weight: 700;
+  border-radius: var(--raio-sm);
+}
+
+.skip-link:focus {
+  top: var(--espaco-4);
+}
+
+/*Header*/
+.header {
+  background: var(--cor-header);
+  color: var(--cor-texto-invertido);
+}
+
+.header__inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-2);
+  padding-block: var(--espaco-4);
+}
+
+.header__logo {
+  font-family: var(--fonte-titulo);
+  font-size: 1.375rem;
+  font-weight: 800;
+  color: inherit;
+  text-decoration: none;
+}
+
+.header__logo span {
+  color: var(--amarelo-areia);
+}
+
+@media (min-width: 640px) {
+  .header__inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+/* Navegação */
+.nav__lista {
+  display: flex;
+  gap: var(--espaco-2);
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;
+}
+
+.nav__link {
+  display: block;
+  padding: var(--espaco-2) var(--espaco-4);
+  border-radius: var(--raio-sm);
+  color: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color var(--transicao);
+}
+
+.nav__link:hover {
+  background: rgba(245, 243, 236, 0.12);
+}
+
+.nav__link[aria-current="page"] {
+  box-shadow: inset 0 -3px 0 var(--amarelo-areia);
+}
+
+/*  Footer  */
+.footer {
+  margin-top: var(--espaco-16);
+  padding-block: var(--espaco-12);
+  background: var(--cor-header);
+  color: var(--cor-texto-invertido);
+}
+
+.footer__inner {
+  display: grid;
+  gap: var(--espaco-2);
+}
+
+.footer__marca {
+  font-family: var(--fonte-titulo);
+  font-size: var(--titulo-card);
+  font-weight: 800;
+}
+
+.footer__aviso {
+  font-size: var(--texto-legenda);
+  opacity: 0.8;
+}
+
+/* Foco amarelo sobre fundos escuros */
+.header :focus-visible,
+.footer :focus-visible {
+  outline-color: var(--amarelo-areia);
+}
+
+/*  Botões  */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--altura-campo);
+  padding-inline: var(--espaco-6);
+  border: 2px solid transparent;
+  border-radius: var(--raio-md);
+  font-family: inherit;
+  font-size: var(--texto-base);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color var(--transicao), color var(--transicao);
+}
+
+.btn--primario {
+  background: var(--verde-campo);
+  color: var(--cor-texto-invertido);
+}
+
+.btn--primario:hover {
+  background: var(--verde-floresta);
+}
+
+.btn--secundario {
+  background: transparent;
+  border-color: var(--verde-campo);
+  color: var(--verde-campo);
+}
+
+.btn--secundario:hover {
+  background: var(--verde-campo);
+  color: var(--cor-texto-invertido);
+}
+
+/* ---------- Badges ---------- */
+.badge {
+  display: inline-block;
+  padding: var(--espaco-1) var(--espaco-2);
+  border: 1px solid var(--verde-campo);
+  border-radius: var(--raio-sm);
+  color: var(--verde-campo);
+  font-size: var(--texto-legenda);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.badge--atencao {
+  background: var(--amarelo-areia);
+  border-color: var(--amarelo-areia);
+  color: var(--carvao);
+}
+
+/* ---------- Campo de busca ---------- */
+.campo {
+  width: 100%;
+  min-height: var(--altura-campo);
+  padding-inline: var(--espaco-4);
+  border: 2px solid var(--cor-borda-campo);
+  border-radius: var(--raio-md);
+  background: var(--cor-superficie);
+  color: var(--cor-texto);
+  font-family: inherit;
+  font-size: var(--texto-base);
+}
+
+.campo:focus-visible {
+  border-color: var(--verde-campo);
+}

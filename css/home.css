@@ -1,0 +1,217 @@
+
+/* ---------- Hero ---------- */
+.hero {
+  padding-block: var(--espaco-12);
+  background: var(--cor-header);
+  color: var(--cor-texto-invertido);
+}
+
+.hero__inner {
+  display: grid;
+  gap: var(--espaco-8);
+  align-items: center;
+}
+
+.hero__etiqueta {
+  margin-bottom: var(--espaco-4);
+  font-size: var(--texto-legenda);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+.hero h1 span {
+  display: block;
+  color: var(--amarelo-areia);
+}
+
+.hero__descricao {
+  max-width: 40ch;
+  margin-top: var(--espaco-4);
+  font-size: 1.125rem;
+}
+
+.hero__acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espaco-4);
+  margin-top: var(--espaco-8);
+}
+
+.hero :focus-visible {
+  outline-color: var(--amarelo-areia);
+}
+
+/* Arte provisória: círculo central de campo */
+.hero__arte {
+  display: none;
+  position: relative;
+  min-height: 320px;
+}
+
+.hero__arte::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: min(100%, 320px);
+  aspect-ratio: 1;
+  border: 3px solid rgba(245, 243, 236, 0.35);
+  border-radius: 50%;
+}
+
+.hero__arte::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 3px;
+  background: rgba(245, 243, 236, 0.35);
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    padding-block: var(--espaco-16);
+  }
+
+  .hero__inner {
+    grid-template-columns: 1.3fr 1fr;
+  }
+
+  .hero__arte {
+    display: block;
+  }
+}
+
+/*Contador*/
+.contagem {
+  padding-block: var(--espaco-8);
+  background: var(--carvao);
+  color: var(--cor-texto-invertido);
+  text-align: center;
+}
+
+.contagem__titulo {
+  margin-bottom: var(--espaco-6);
+  font-size: var(--titulo-card);
+}
+
+.contagem__relogio {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--espaco-2);
+  max-width: 720px;
+  margin-inline: auto;
+}
+
+.contagem__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--espaco-1);
+}
+
+.contagem__numero {
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.contagem__rotulo {
+  color: var(--amarelo-areia);
+  font-size: var(--texto-legenda);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (min-width: 640px) {
+  .contagem__numero {
+    font-size: 3.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .contagem__numero {
+    font-size: 4.5rem;
+  }
+}
+
+/*Banner de ingressos*/
+.ingressos {
+  padding-block: var(--espaco-12);
+}
+
+.ingressos__banner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-6);
+  padding: var(--espaco-8) var(--espaco-6);
+  border-radius: var(--raio-lg);
+  background: var(--amarelo-areia);
+  color: var(--carvao);
+}
+
+.ingressos__banner p {
+  max-width: 55ch;
+  margin-top: var(--espaco-2);
+}
+
+@media (min-width: 1024px) {
+  .ingressos__banner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--espaco-12);
+  }
+}
+
+/*Atalhos*/
+.atalhos h2 {
+  margin-bottom: var(--espaco-6);
+}
+
+.atalhos__lista {
+  display: grid;
+  gap: var(--espaco-4);
+  padding: 0;
+  list-style: none;
+}
+
+.atalho {
+  display: block;
+  height: 100%;
+  padding: var(--espaco-6);
+  border-radius: var(--raio-lg);
+  background: var(--cor-superficie);
+  box-shadow: var(--sombra-suave);
+  color: var(--cor-texto);
+  text-decoration: none;
+  transition: transform var(--transicao);
+}
+
+.atalho:hover {
+  transform: translateY(-4px);
+}
+
+.atalho__numero {
+  display: block;
+  margin-bottom: var(--espaco-2);
+  color: var(--coral);
+  font-family: var(--fonte-titulo);
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.atalho__titulo {
+  margin-bottom: var(--espaco-2);
+}
+
+@media (min-width: 1024px) {
+  .atalhos__lista {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

@@ -105,7 +105,8 @@
 
 /* Foco amarelo sobre fundos escuros */
 .header :focus-visible,
-.footer :focus-visible {
+.footer :focus-visible,
+.pagina-topo :focus-visible {
   outline-color: var(--amarelo-areia);
 }
 
@@ -197,4 +198,107 @@
 
 .campo:focus-visible {
   border-color: var(--verde-campo);
+}
+
+/* ---------- Botão ativo (filtros) ---------- */
+.btn--secundario[aria-pressed="true"] {
+  background: var(--verde-campo);
+  color: var(--cor-texto-invertido);
+}
+
+/* ---------- Seção genérica ---------- */
+.secao {
+  padding-block: var(--espaco-8);
+}
+
+/* ---------- Topo das páginas internas ---------- */
+.pagina-topo {
+  padding-block: var(--espaco-12);
+  background: var(--cor-header);
+  color: var(--cor-texto-invertido);
+}
+
+.pagina-topo p {
+  max-width: 55ch;
+  margin-top: var(--espaco-4);
+}
+
+.pagina-topo .badge--atencao {
+  margin-top: var(--espaco-4);
+}
+
+/* ---------- Grade de cards ---------- */
+.grade {
+  display: grid;
+  gap: var(--espaco-4);
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 640px) {
+  .grade {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grade {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ---------- Card ---------- */
+.card {
+  display: block;
+  height: 100%;
+  padding: var(--espaco-6);
+  border-radius: var(--raio-lg);
+  background: var(--cor-superficie);
+  box-shadow: var(--sombra-suave);
+}
+
+.card--link {
+  color: var(--cor-texto);
+  text-decoration: none;
+  transition: transform var(--transicao);
+}
+
+.card--link:hover {
+  transform: translateY(-4px);
+}
+
+.card__destaque {
+  display: block;
+  margin-bottom: var(--espaco-2);
+  color: var(--coral);
+  font-family: var(--fonte-titulo);
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.card__titulo {
+  margin-bottom: var(--espaco-2);
+}
+
+/* ---------- Busca e filtros ---------- */
+.filtros {
+  display: grid;
+  gap: var(--espaco-4);
+}
+
+.filtros .campo {
+  max-width: 420px;
+}
+
+.filtros__botoes {
+  display: flex;
+  gap: var(--espaco-2);
+  padding: var(--espaco-2);
+  overflow-x: auto;
+}
+
+.filtros__botoes .btn {
+  flex-shrink: 0;
+  white-space: nowrap;
 }

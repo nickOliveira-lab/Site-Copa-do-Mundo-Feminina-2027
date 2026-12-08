@@ -169,49 +169,8 @@
 }
 
 /*Atalhos*/
+/* ---------- Atalhos ---------- */
+
 .atalhos h2 {
   margin-bottom: var(--espaco-6);
-}
-
-.atalhos__lista {
-  display: grid;
-  gap: var(--espaco-4);
-  padding: 0;
-  list-style: none;
-}
-
-.atalho {
-  display: block;
-  height: 100%;
-  padding: var(--espaco-6);
-  border-radius: var(--raio-lg);
-  background: var(--cor-superficie);
-  box-shadow: var(--sombra-suave);
-  color: var(--cor-texto);
-  text-decoration: none;
-  transition: transform var(--transicao);
-}
-
-.atalho:hover {
-  transform: translateY(-4px);
-}
-
-.atalho__numero {
-  display: block;
-  margin-bottom: var(--espaco-2);
-  color: var(--coral);
-  font-family: var(--fonte-titulo);
-  font-size: 3rem;
-  font-weight: 800;
-  line-height: 1;
-}
-
-.atalho__titulo {
-  margin-bottom: var(--espaco-2);
-}
-
-@media (min-width: 1024px) {
-  .atalhos__lista {
-    grid-template-columns: repeat(3, 1fr);
-  }
 }

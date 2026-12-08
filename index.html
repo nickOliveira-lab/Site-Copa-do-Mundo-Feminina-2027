@@ -37,15 +37,15 @@
 
   <main id="conteudo">
     <section class="hero" aria-labelledby="hero-titulo">
-      <div class="container hero--inner">
+      <div class="container hero__inner">
         <div class="hero__texto">
-          <p class="hero__etiqueta">Brasil * 24 de junho a 25 de julho de 2027</p>
-          <h1 id="hero__titulo">
+          <p class="hero__etiqueta">Brasil · 24 de junho a 25 de julho de 2027</p>
+          <h1 id="hero-titulo">
             O futebol é delas.
             <span>O mundo está de olho.</span>
           </h1>
           <p class="hero__descricao">
-            Acompanhe seleções, jogos e cidades-sede da Copa do mundo
+            Acompanhe seleções, jogos e cidades-sede da Copa do Mundo
             Feminina de 2027 em um portal independente.
           </p>
           <div class="hero__acoes">
@@ -53,9 +53,34 @@
             <a class="btn btn--contorno-claro" href="jogos.html">Ver jogos</a>
           </div>
         </div>
-
         <div class="hero__arte" aria-hidden="true"></div>
+      </div>
+    </section>
 
+
+
+    <section class="contagem" aria-labelledby="contagem-titulo">
+
+      <div class="container">
+        <h2 class="contagem__titulo" id="contagem-titulo">Flatam para a abertura</h2>
+        <div class="contagem__relogio" role="timer">
+          <div class="contagem__item">
+          <span class="contagem__numero" id="dias">---</span>
+          <span class="contagem__rotulo">dias</span>
+          </div>
+          <div class="contagem__item">
+            <span class="contagem__numero" id="horas">--</span>
+            <span class="contagem__rotulo">horas</span>
+          </div>
+          <div class="contagem__item">
+            <span class="contagem__numero" id="minutos">--</span>
+            <span class="contagem__rotulo">min</span>
+          </div>
+          <div class="contagem__item">
+            <span class="contagem__numero" id="segundos">--</span>
+            <span class="contagem__rotulo">seg</span>
+          </div>
+        </div>
       </div>
     </section>
 

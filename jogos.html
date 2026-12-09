@@ -34,7 +34,7 @@
 
         <section class="pagina-topo">
             <div class="container">
-                <h1>O mainho até a final</h1>
+                <h1>O Caminho até a final</h1>
                 <p>Da fase de grupos à decisão: acompanhe as partidas da Copa do Mundo Feminina de 2027</p>
             </div>
         </section>
@@ -118,8 +118,31 @@
       </ul>
     </section>
 
+    <section class="container secao" id="palpite" aria-labelledby="palpite-titulo">
+      <h2 class="secao__titulo" id="palpite-titulo">Palpite recreativo</h2>
+      <div class="card">
+        <p><strong>Atenção:</strong> os palpites são só diversão. Não envolvem apostas nem premiações.</p>
 
+        <form class="formulario" id="form-palpite">
+          <h3 class="card__titulo">Seleção A x Seleção B</h3>
 
+          <div>
+            <label for="gols-a">Gols da Seleção A</label>
+            <input class="campo" type="number" id="gols-a" name="gols-a"
+                   min="0" max="20" inputmode="numeric" required>
+          </div>
+
+          <div>
+            <label for="gols-b">Gols da Seleção B</label>
+            <input class="campo" type="number" id="gols-b" name="gols-b"
+                   min="0" max="20" inputmode="numeric" required>
+          </div>
+
+          <button class="btn btn--primario" type="submit">Enviar palpite</button>
+          <p id="mensagem-palpite" role="status"></p>
+        </form>
+      </div>
+    </section>
 
 
     </main>

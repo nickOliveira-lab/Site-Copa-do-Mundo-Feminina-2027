@@ -75,10 +75,7 @@ Inter para textos, e layout com abordagem mobile-first (pontos de quebra em
 - Adicionar bandeiras e fotografias.
 - Integrar o backend em Django, com templates e salvamento dos palpites.
 
-## Equipe
+## Aluno
 
-- [Nome do integrante 1]
-- [Nome do integrante 2]
-- [Nome do integrante 3]
+-Nicolas Oliveira Pereira
 
-Disciplina: Desenvolvimento Web · Professora: [nome] · [Instituição] · 2026

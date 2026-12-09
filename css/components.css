@@ -211,6 +211,10 @@
   padding-block: var(--espaco-8);
 }
 
+.secao__titulo {
+  margin-bottom: var(--espaco-6);
+}
+
 /* ---------- Topo das páginas internas ---------- */
 .pagina-topo {
   padding-block: var(--espaco-12);
@@ -247,6 +251,10 @@
   }
 }
 
+.grade--coluna{
+  grid-template-columns: 1fr;
+}
+
 /* ---------- Card ---------- */
 .card {
   display: block;
@@ -279,6 +287,20 @@
 
 .card__titulo {
   margin-bottom: var(--espaco-2);
+}
+
+.card--horizontal{
+  display: flex;
+  align-items: center;
+  gap: var(--espaco-6)
+}
+.card--horizontal .card__destaque{
+  min-width: 4rem;
+  margin-bottom: 0;
+  text-align: center;
+}
+.card--horizontal .card__titulo{
+  margin-bottom: var(--espaco-1);
 }
 
 /* ---------- Busca e filtros ---------- */

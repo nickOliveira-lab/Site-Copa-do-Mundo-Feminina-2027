@@ -1,131 +1,160 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jogos da Copa</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogos — Elas em Campo</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script src="js/jogos.js" defer></script>
 </head>
 <body>
-  <header>
-    <div>
-      <a href="#">Copa Feminina 2027</a>
-      <nav aria-label="Principal">
-        <ul>
-          <li><a href="index.html" aria-current="page">Início</a></li>
-          <li><a href="selecoes.html">Seleções</a></li>
-          <li><a href="sedes.html">Sedes</a></li>
-          <li><a href="jogos.html">Jogos</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-    <main>
-        <Section id="proximosJogos" aria-label="Próximos jogos da Copa">
-            <h1>Proximos jogos da Copa</h1>
-            <div>
-                <time datetime="2027-06-24">
-                    <span>24</span>
-                    <span>jun</span>
-                </time>
+<!---------------------------------------Header------------------------------------------------------->
+    <header class="header">
+        <div class="container header__inner">
+        <a class="header__logo" href="index.html">Elas em <span>Campo</span></a>
+        <nav class="nav" aria-label="Principal">
+            <ul class="nav__lista">
+            <li><a class="nav__link" href="index.html">Início</a></li>
+            <li><a class="nav__link" href="selecoes.html">Seleções</a></li>
+            <li><a class="nav__link" href="jogos.html" aria-current="page">Jogos</a></li>
+            <li><a class="nav__link" href="sedes.html">Sedes</a></li>
+            </ul>
+        </nav>
+        </div>
+    </header>
+<!--------------------------------------------Main----------------------------------------------->
+    <main id="conteudo">
+
+        <section class="pagina-topo">
+            <div class="container">
+                <h1>O Caminho até a final</h1>
+                <p>Da fase de grupos à decisão: acompanhe as partidas da Copa do Mundo Feminina de 2027</p>
             </div>
-            <div>
-                <h3>Brasil x [Adversária]</h3>
-                <p>Rio de janeiro * Maracanã * Jogo de abertura</p>
+        </section>
+
+        <section class="container secao" aria-label="Navegação entre fases">
+            <div class="filtros__botoes">
+                <a class="btn btn--secundario" href="#grupos">Fase de grupos</a>
+                <a class="btn btn--secundario" href="#eliminatorias">Eliminatórias</a>
+                <a class="btn btn--secundario" href="#palpite">Palpite</a>
             </div>
-            <div>
-                <time datetime="2027-06-29">
-                    <span>29</span>
-                    <span>jun</span>
-                </time>
-            </div>
-            <div>
-                <h3>Brasil x [Adversária]</h3>
-                <p>São Paulo * Estádio do Dique</p>
-            </div>
-            <div>
-                <time datetime="2027-07-04">
-                    <span>04</span>
-                    <span>jul</span>
-                </time>
-            </div>
-            <div>
-                <h3>Brasil x [Adversária]</h3>
-                <p>Brasilia * Estádio do Dique</p>
-            </div>        
-        </Section>
+        </section>
 
-        <section id="palpite" aria-label="Deixe seu Palpite">
-            <h1>Deixe seu Palpite</h1>
+        <section class="containte secao" id="grupos" aria-labeledby="grupos-titulo">
+            <h2 class="secao__titulo" id="grupos-titulo">Fase de grupos</h2>
+            <ul class="grade grade--coluna">
+                <li>
+                    <article class="card card==horizontal">
+                        <span class="card__destaque" aria-hidden="true">24</span>
+                        <div>
+                            <h3 class="card__titulo">Seleção A x Seleção B</h3>
+                            <p><time datetime="2027-06-24">24 de junho</time> * Grupo A * Cidade-sede</Cidade-sede></p>
+                        </div>
+                    </article>
+                </li>
 
-            <form>
-                <label for="nome">Nome</label>
-                <input id="nome" type="text" required>
-                <label for="email">Email</label>
-                <input id="email" type="text" required>
+                <li>
+                    <article class="card card==horizontal">
+                        <span class="card__destaque" aria-hidden="true">25</span>
+                        <div>
+                            <h3 class="card__titulo">Seleção C x Seleção D</h3>
+                            <p><time datetime="2027-06-25">25 de junho</time> * Grupo B * Cidade-sede</Cidade-sede></p>
+                        </div>
+                    </article>
+                </li>
 
-            <fieldset>
-                <legend>Brasil x [Adversária] · 24/06</legend>
+                <li>
+                    <article class="card card==horizontal">
+                        <span class="card__destaque" aria-hidden="true">26</span>
+                        <div>
+                            <h3 class="card__titulo">Seleção E x Seleção F</h3>
+                            <p><time datetime="2027-06-26">26 de junho</time> * Grupo C * Cidade-sede</Cidade-sede></p>
+                        </div>
+                    </article>
+                </li>
 
-                <div>
-                <label for="jogo1_brasil">Gols do Brasil</label>
-                <input type="number" id="jogo1_brasil" name="jogo1_brasil" min="0" step="1" />
-                </div>
-
-                <div>
-                <label for="jogo1_adversaria">Gols da adversária</label>
-                <input type="number" id="jogo1_adversaria" name="jogo1_adversaria" min="0" step="1" />
-                </div>
-            </fieldset>
-
-            <!-- Jogo 2: 29/06 -->
-            <fieldset>
-                <legend>Brasil x [Adversária] · 29/06</legend>
-
-                <div>
-                <label for="jogo2_brasil">Gols do Brasil</label>
-                <input type="number" id="jogo2_brasil" name="jogo2_brasil" min="0" step="1" />
-                </div>
-
-                <div>
-                <label for="jogo2_adversaria">Gols da adversária</label>
-                <input type="number" id="jogo2_adversaria" name="jogo2_adversaria" min="0" step="1" />
-                </div>
-            </fieldset>
-
-            <!-- Jogo 3: 04/07 -->
-            <fieldset>
-                <legend>Brasil x [Adversária] · 04/07</legend>
-
-                <div>
-                <label for="jogo3_brasil">Gols do Brasil</label>
-                <input type="number" id="jogo3_brasil" name="jogo3_brasil" min="0" step="1" />
-                </div>
-
-                <div>
-                <label for="jogo3_adversaria">Gols da adversária</label>
-                <input type="number" id="jogo3_adversaria" name="jogo3_adversaria" min="0" step="1" />
-                </div>
-            </fieldset>
-
-            <button type="submit">Enviar palpite</button>
-
-            </form>
+            </ul>
 
         </section>
 
-    <footer>
-    <p>
-      Fontes dos dados:
-      <a href="https://www.fifa.com" target="_blank" rel="noopener noreferrer">FIFA</a>,
-      <a href="https://www.cbf.com.br" target="_blank" rel="noopener noreferrer">CBF</a>
-    </p>
-  </footer>
+        <section class="container secao" id="eliminatorias" aria-labelledby="eliminatorias-titulo">
+      <h2 class="secao__titulo" id="eliminatorias-titulo">Eliminatórias</h2>
+      <ul class="grade">
+        <li>
+          <article class="card">
+            <span class="card__destaque" aria-hidden="true">8</span>
+            <h3 class="card__titulo">Oitavas de final</h3>
+            <p>Confrontos definidos após a fase de grupos.</p>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <span class="card__destaque" aria-hidden="true">4</span>
+            <h3 class="card__titulo">Quartas de final</h3>
+            <p>Os vencedores das oitavas se enfrentam.</p>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <span class="card__destaque" aria-hidden="true">2</span>
+            <h3 class="card__titulo">Semifinais</h3>
+            <p>Quatro seleções na disputa pela final.</p>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <span class="card__destaque" aria-hidden="true">1</span>
+            <h3 class="card__titulo">Final</h3>
+            <p>A decisão do título.</p>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <section class="container secao" id="palpite" aria-labelledby="palpite-titulo">
+      <h2 class="secao__titulo" id="palpite-titulo">Palpite recreativo</h2>
+      <div class="card">
+        <p><strong>Atenção:</strong> os palpites são só diversão. Não envolvem apostas nem premiações.</p>
+
+        <form class="formulario" id="form-palpite">
+          <h3 class="card__titulo">Seleção A x Seleção B</h3>
+
+          <div>
+            <label for="gols-a">Gols da Seleção A</label>
+            <input class="campo" type="number" id="gols-a" name="gols-a"
+                   min="0" max="20" inputmode="numeric" required>
+          </div>
+
+          <div>
+            <label for="gols-b">Gols da Seleção B</label>
+            <input class="campo" type="number" id="gols-b" name="gols-b"
+                   min="0" max="20" inputmode="numeric" required>
+          </div>
+
+          <button class="btn btn--primario" type="submit">Enviar palpite</button>
+          <p id="mensagem-palpite" role="status"></p>
+        </form>
+      </div>
+    </section>
+
 
     </main>
+
+    <!-----------------------------------------Footer----------------------------------------------------------------->
+    <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__marca">Elas em Campo</p>
+      <p>O futebol é delas. O mundo está de olho.</p>
+      <p class="footer__aviso">Portal independente, sem vínculo oficial com a FIFA. Projeto acadêmico.</p>
+    </div>
+  </footer>
     
 </body>
 </html>

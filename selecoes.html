@@ -1,15 +1,31 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Seleções Classificadas</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seleções — Elas em Campo</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script src="js/selecoes.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html">Elas em <span>Campo</span></a>
+      <nav class="nav" aria-label="Principal">
+        <ul class="nav__lista">
+          <li><a class="nav__link" href="index.html">Início</a></li>
+          <li><a class="nav__link" href="selecoes.html" aria-current="page">Seleções</a></li>
+          <li><a class="nav__link" href="jogos.html">Jogos</a></li>
+          <li><a class="nav__link" href="sedes.html">Sedes</a></li>
   <header>
     <div>
       <a href="#">Copa Feminina 2027</a>
@@ -24,59 +40,107 @@
     </div>
   </header>
 
-    <main>
-        <section id="selecoes">
-            <h1>Seleções Classificadas</h1>
-            <p>32 vagas no total. A lista cresce conforme as eliminatórias e a repescagem terminam.</p>
-        </section>
+  <main id="conteudo">
 
-        <section aria-label="Filtros e busca de seleções">
-            <div role="group" aria-label="Filtrar por confederação">
-                <button type="button" aria-pressed="true" data-filter="todas">Todas</button>
-                <button type="button" aria-pressed="false" data-filter="afc">AFC</button>
-                <button type="button" aria-pressed="false" data-filter="caf">CAF</button>
-                <button type="button" aria-pressed="false" data-filter="concacaf">Concacaf</button>
-                <button type="button" aria-pressed="false" data-filter="conmebol">Conmebol</button>
-                <button type="button" aria-pressed="false" data-filter="ofc">OFC</button>
-                <button type="button" aria-pressed="false" data-filter="uefa">UEFA</button>
-            </div>
+    <section class="pagina-topo">
+      <div class="container">
+        <h1>Seleções</h1>
+        <p>Conheça as equipes da Copa do Mundo Feminina de 2027 e filtre por confederação.</p>
+        <div class="badge badge--atencao" id="resultado" role="status">Exibindo 8 seleções</div>
+      </div>
+    </section>
 
-            <div>
-                <label for="busca">Buscar seleção:</label>
-                <input id="busca" type="search">
-            </div>
-        </section>
+    <section class="container secao" aria-label="Busca e filtros">
+      <div class="filtros">
+        <label class="sr-only" for="busca">Buscar seleção</label>
+        <input class="campo" type="search" id="busca" name="busca"
+               placeholder="Buscar seleção" autocomplete="off">
 
-        <section class="secao-selecoes" aria-label="Lista de seleções">
-            <div class="carrossel-container">
-                <button type="button" id="grid-anterior" aria-label="Seleções anteriores">&larr;</button>
+        <div class="filtros__botoes" role="group" aria-label="Filtrar por confederação">
+          <button class="btn btn--secundario" type="button" data-filtro="todas" aria-pressed="true">Todas</button>
+          <button class="btn btn--secundario" type="button" data-filtro="AFC" aria-pressed="false">AFC</button>
+          <button class="btn btn--secundario" type="button" data-filtro="CAF" aria-pressed="false">CAF</button>
+          <button class="btn btn--secundario" type="button" data-filtro="CONCACAF" aria-pressed="false">CONCACAF</button>
+          <button class="btn btn--secundario" type="button" data-filtro="CONMEBOL" aria-pressed="false">CONMEBOL</button>
+          <button class="btn btn--secundario" type="button" data-filtro="OFC" aria-pressed="false">OFC</button>
+          <button class="btn btn--secundario" type="button" data-filtro="UEFA" aria-pressed="false">UEFA</button>
+        </div>
+      </div>
+    </section>
 
-                <div id="grid-selecoes" class="grid-selecoes">
-                    <article>
-                        <img src="img/jumentusFC.jpg" alt="Escudo ou foto da Seleção 1" width="200" height="150">
-                        <h2>Seleção 1</h2>
-                        <p>Confederação: UEFA</p>
-                    </article>
+    <section class="container secao" aria-labelledby="lista-titulo">
+      <h2 class="sr-only" id="lista-titulo">Lista de seleções</h2>
 
-                    <article>
-                        <img src="img/pariz-sangerman.jpg" alt="Escudo ou foto da Seleção 2" width="200" height="150">
-                        <h2>Seleção 2</h2>
-                        <p>Confederação: AFC</p>
-                    </article>
+      <ul class="grade" id="lista">
+        <li data-confederacao="CONMEBOL">
+          <article class="card">
+            <span class="card__destaque" aria-hidden="true">BRA</span>
+            <h3 class="card__titulo">Brasil</h3>
+            <span class="badge">CONMEBOL</span>
+          </article>
+        </li>
+        <li data-confederacao="CONMEBOL">
+          <article class="card">
+            <span class="card__destaque" aria-hidden="true">ARG</span>
+            <h3 class="card__titulo">Argentina</h3>
+            <span class="badge">CONMEBOL</span>
+          </article>
+        </li>
+        <li data-confederacao="CONMEBOL">
+          <article class="card">
+            <span class="card__destaque" aria-hidden="true">COL</span>
+            <h3 class="card__titulo">Colômbia</h3>
+            <span class="badge">CONMEBOL</span>
+          </article>
+        </li>
+        <li data-confederacao="CONCACAF">
+          <article class="card">
+            <span class="card__destaque" aria-hidden="true">USA</span>
+            <h3 class="card__titulo">Estados Unidos</h3>
+            <span class="badge">CONCACAF</span>
+          </article>
+        </li>
+        <li data-confederacao="AFC">
+          <article class="card">
+            <span class="card__destaque" aria-hidden="true">JPN</span>
+            <h3 class="card__titulo">Japão</h3>
+            <span class="badge">AFC</span>
+          </article>
+        </li>
+        <li data-confederacao="UEFA">
+          <article class="card">
+            <span class="card__destaque" aria-hidden="true">GER</span>
+            <h3 class="card__titulo">Alemanha</h3>
+            <span class="badge">UEFA</span>
+          </article>
+        </li>
+        <li data-confederacao="CAF">
+          <article class="card">
+            <span class="card__destaque" aria-hidden="true">NGA</span>
+            <h3 class="card__titulo">Nigéria</h3>
+            <span class="badge">CAF</span>
+          </article>
+        </li>
+        <li data-confederacao="OFC">
+          <article class="card">
+            <span class="card__destaque" aria-hidden="true">NZL</span>
+            <h3 class="card__titulo">Nova Zelândia</h3>
+            <span class="badge">OFC</span>
+          </article>
+        </li>
+      </ul>
 
-                    <article>
-                        <img src="img/Real-Madruga.jpg" alt="Escudo ou foto da Seleção 3" width="200" height="150">
-                        <h2>Seleção 3</h2>
-                        <p>Confederação: CAF</p>
-                    </article>
+      <p id="vazio" hidden>Nenhuma seleção encontrada. Tente outro nome ou filtro.</p>
+    </section>
 
-                    <article>
-                        <img src="img/real-matismo.jpg" alt="Escudo ou foto da Seleção 4" width="200" height="150">
-                        <h2>Seleção 4</h2>
-                        <p>Confederação: CONCACAF</p>
-                    </article>
-                </div>
+  </main>
 
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__marca">Elas em Campo</p>
+      <p>O futebol é delas. O mundo está de olho.</p>
+      <p class="footer__aviso">Portal independente, sem vínculo oficial com a FIFA. Projeto acadêmico.</p>
+    </div>
                 <button type="button" id="grid-proximo" aria-label="Próximas seleções">&rarr;</button>
             </div>
         </section>

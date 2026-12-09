@@ -1,0 +1,66 @@
+/*tokens.css - Site Copa*/
+/*Decisões de paleta de cores, estilos e fontes*/
+
+:root {
+    /*Paleta de cores*/
+    --verde-floresta: #103D32;
+    --verde-campo: #176B50;
+    --amarelo-areia: #EACB63;
+    --coral: #E56D50;
+    --off-white: #F5F3EC;
+    --carvao: #202B29;
+
+    /*Papeis das cores*/
+
+    --cor-fundo: var(--off-white);
+    --cor-texto: var(--carvao);
+    --cor-destaque: var(--verde-campo);
+    --cor-header: var(--verde-floresta);
+    --cor-texto-invertido: var(--off-white);
+    --cor-superficie: #FFFFFF;
+    --cor-borda-campo: #7A8582;
+
+    /*Fontes*/
+
+    --fonte-titulo: "Archivo", system-ui, sans-serif;
+    --fonte-texto: 'Inter', system-ui, sans-serif;
+
+    /*Tamanho de texto (Mobile)*/
+    --titulo-principal: 2.25rem;   /* 36px */
+    --titulo-secao:     1.625rem;  /* 26px */
+    --titulo-card:      1.125rem;  /* 18px */
+    --texto-base:       1rem;      /* 16px */
+    --texto-legenda:    0.75rem;   /* 12px */ 
+    
+    /*Espaçamentos*/
+
+    --espaco-1:  4px;
+    --espaco-2:  8px;
+    --espaco-4:  16px;
+    --espaco-6:  24px;
+    --espaco-8:  32px;
+    --espaco-12: 48px;
+    --espaco-16: 64px;
+
+    /*Bordas, layout e movimentos*/
+
+    --raio-sm: 8px;
+    --raio-md: 12px;
+    --raio-lg: 16px;
+    --largura-maxima: 1280px;
+    --altura-campo: 44px;
+    --transicao: 200ms ease;
+    --sombra-suave: 0 2px 8px rgba(16, 61, 50, 0.12);
+
+}
+
+/* Tamanho de texto no desktop*/
+
+@media (min-width: 1024px){
+    :root {
+        --titulo-principal: 4rem;
+        --titulo-secao: 2.25rem;
+        --titulo-card: 1.25rem;
+        --texto-legenda: 0.875rem;
+    }
+}

@@ -1,140 +1,146 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Copa Feminina 2027 — Brasil</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elas em Campo - Copa Feminina 2027</title>
+
+    <!--Importando fontes-->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Importando padrões de tokens.css, base.css e components-->
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/home.css">
+    <script src="js/countdown.js" defer></script>
 </head>
 <body>
-
-
-  <header>
-    <div>
-      <a href="#">Copa Feminina 2027</a>
-      <nav aria-label="Principal">
-        <ul>
-          <li><a href="index.html" aria-current="page">Início</a></li>
-          <li><a href="selecoes.html">Seleções</a></li>
-          <li><a href="sedes.html">Sedes</a></li>
-          <li><a href="jogos.html">Jogos</a></li>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <!-- Header com menu-->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html">Elas em <span>Campo</span></a>
+      <nav class="nav" aria-label="Principal">
+        <ul class="nav__lista">
+          <li><a class="nav__link" href="index.html" aria-current="page">Início</a></li>
+          <li><a class="nav__link" href="selecoes.html">Seleções</a></li>
+          <li><a class="nav__link" href="jogos.html">Jogos</a></li>
+          <li><a class="nav__link" href="sedes.html">Sedes</a></li>
         </ul>
       </nav>
     </div>
   </header>
-
-
-  <main>
-
-    <section id="hero" aria-labelledby="hero-titulo">
-      <div>
-        <p>Brasil · primeira edição na América do Sul</p>
-        <h1 id="hero-titulo">Copa do Mundo Feminina 2027</h1>
-        <p>De 24 de junho a 25 de julho de 2027, com 32 seleções em 8 cidades-sede.</p>
-        <div>
-          <a href="jogos.html" class="btn-primary">Ver jogos do Brasil</a>
-          <a href="sedes.html" class="btn-outline">Conhecer as sedes</a>
+    <!--Baner com hero image-->
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="container hero__inner">
+        <div class="hero__texto">
+          <p class="hero__etiqueta">Brasil · 24 de junho a 25 de julho de 2027</p>
+          <h1 id="hero-titulo">
+            O futebol é delas.
+            <span>O mundo está de olho.</span>
+          </h1>
+          <p class="hero__descricao">
+            Acompanhe seleções, jogos e cidades-sede da Copa do Mundo
+            Feminina de 2027 em um portal independente.
+          </p>
+          <div class="hero__acoes">
+            <a class="btn btn--claro" href="selecoes.html">Ver seleções</a>
+            <a class="btn btn--contorno-claro" href="jogos.html">Ver jogos</a>
+          </div>
         </div>
-      </div>
-      <figure class="placeholder">
-        <figcaption>Imagem de destaque: [foto de jogadoras ou estádio]</figcaption>
-      </figure>
-    </section>
-
-    <section id="contagem" aria-labelledby="contagem-titulo">
-      <h2 id="contagem-titulo">Faltam para a abertura no Maracanã</h2>
-      <div aria-live="polite">
-        <div>
-          <span id="cd-days">000</span>
-          <span>dias</span>
-        </div>
-        <div>
-          <span id="cd-hours">00</span>
-          <span>horas</span>
-        </div>
-        <div>
-          <span id="cd-minutes">00</span>
-          <span>minutos</span>
-        </div>
-        <div>
-          <span id="cd-seconds">00</span>
-          <span>segundos</span>
-        </div>
-      </div>
-      <p>Números atualizados por JavaScript</p>
-    </section>
-
-
-    <section id="ingressos" aria-labelledby="ingressos-titulo">
-      <div>
-        <h2 id="ingressos-titulo">Ingressos</h2>
-        <p>A venda abre em 1º de dezembro de 2026, às 10h (horário de Brasília), com entradas a partir de R$ 30. Os ingressos são vendidos só pelo site oficial da FIFA.</p>
-      </div>
-      <a href="https://www.fifa.com/tickets" class="btn-primary" target="_blank" rel="noopener noreferrer">
-        Comprar no site da FIFA <span aria-hidden="true">↗</span>
-        <span class="sr-only">(abre em nova aba)</span>
-      </a>
-    </section>
-
-    <section id="explore" aria-labelledby="explore-titulo">
-      <h2 id="explore-titulo">Explore a Copa</h2>
-      <div>
-        <article>
-          <h3>32 seleções</h3>
-          <p>Quem já garantiu vaga, por confederação.</p>
-          <a href="selecoes.html">Ver seleções</a>
-        </article>
-        <article>
-          <h3>8 cidades-sede</h3>
-          <p>Os estádios que recebem os jogos.</p>
-          <a href="sedes.html">Ver sedes</a>
-        </article>
-        <article>
-          <h3>Jogos do Brasil</h3>
-          <p>Datas, estádios e o seu palpite.</p>
-          <a href="jogos.html">Ver jogos</a>
-        </article>
+        <div class="hero__arte" aria-hidden="true"></div>
       </div>
     </section>
 
+    <!--Sessão da contagem-->
+
+    <section class="contagem" aria-labelledby="contagem-titulo">
+
+      <div class="container">
+        <h2 class="contagem__titulo" id="contagem-titulo">Flatam para a abertura</h2>
+        <div class="contagem__relogio" role="timer">
+          <div class="contagem__item">
+          <span class="contagem__numero" id="dias">---</span>
+          <span class="contagem__rotulo">dias</span>
+          </div>
+          <div class="contagem__item">
+            <span class="contagem__numero" id="horas">--</span>
+            <span class="contagem__rotulo">horas</span>
+          </div>
+          <div class="contagem__item">
+            <span class="contagem__numero" id="minutos">--</span>
+            <span class="contagem__rotulo">min</span>
+          </div>
+          <div class="contagem__item">
+            <span class="contagem__numero" id="segundos">--</span>
+            <span class="contagem__rotulo">seg</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Sessão de ingressos-->
+
+    <section class="ingressos" aria-labelledby="ingressos-titulo">
+      <div class="container">
+        <div class="ingressos__banner">
+          <div>
+            <h2 id="ingressos-titulo">Garanta seu ingresso</h2>
+            <p>As vendas são feitas pelo site oficial da FIFA. Confira datas, categorias e valores por lá.</p>
+          </div>
+          <a class="btn btn--primario" href="https://www.fifa.com/" target="_blank" rel="noopener noreferrer">
+            Ir para o site da FIFA
+            <span class="sr-only">(abre em uma nova aba)</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+      <!--Sessão de atalhos-->
+
+    <section class="atalhos" aria-labelledby="atalhos-titulo">
+      <div class="container">
+        <h2 id="atalhos-titulo">Explore o portal</h2>
+        <ul class="grade">
+          <li>
+            <a class="card card--link" href="selecoes.html">
+              <span class="card__destaque" aria-hidden="true">01</span>
+              <h3 class="card__titulo">Seleções</h3>
+              <p>Conheça as equipes classificadas e filtre por confederação.</p>
+            </a>
+          </li>
+          <li>
+            <a class="card card--link" href="jogos.html">
+              <span class="card__destaque" aria-hidden="true">02</span>
+              <h3 class="card__titulo">Jogos</h3>
+              <p>Acompanhe o caminho até a final, rodada por rodada.</p>
+            </a>
+          </li>
+          <li>
+            <a class="card card--link" href="sedes.html">
+              <span class="card__destaque" aria-hidden="true">03</span>
+              <h3 class="card__titulo">Cidades-sede</h3>
+              <p>Explore os estádios e as cidades que vão receber a Copa.</p>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    
   </main>
 
-  <footer>
-    <p>
-      Fontes dos dados:
-      <a href="https://www.fifa.com" target="_blank" rel="noopener noreferrer">FIFA</a>,
-      <a href="https://www.cbf.com.br" target="_blank" rel="noopener noreferrer">CBF</a>
-    </p>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__marca">Elas em Campo</p>
+      <p>O futebol é delas. O mundo está de olho.</p>
+      <p class="footer__aviso">Portal independente, sem vínculo oficial com a FIFA. Projeto acadêmico.</p>
+    </div>
   </footer>
-  <script>
-    var abertura = new Date(2027, 5, 16, 0, 0).getTime();
-    var elDias = document.getElementById('cd-days');
-    var elHoras = document.getElementById('cd-hours');
-    var elMinutos = document.getElementById('cd-minutes');
-    var elSegundos = document.getElementById('cd-seconds');
-
-    function atualizarContador(){
-      var agora = Date.now();
-      var diferenca = abertura - agora;
-      if (diferenca <0 ) diferenca =0;
-
-      var dias = Math.floor(diferenca / 86400000);
-      var horas = Math.floor((diferenca % 86400000) / 3600000);
-      var minutos = Math.floor((diferenca % 3600000) / 60000);
-      var segundos = Math.floor((diferenca % 60000) / 1000);
-
-
-      elDias.textContent = String(dias).padStart(3, '0');
-      elHoras.textContent = String(horas).padStart(2, '0');
-      elMinutos.textContent = String(minutos).padStart(2, '0');
-      elSegundos.textContent = String(segundos).padStart(2, '0');
-
-    }
-      atualizarContador();
-      setInterval(atualizarContador, 1000);
-  </script>
 </body>
 </html>
